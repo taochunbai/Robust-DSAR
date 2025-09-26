@@ -1,6 +1,6 @@
-# Code for the paper: [Robust estimation for dynamic spatial autoregression models with nearly optimal rates]
+# Code for the paper: Robust estimation for dynamic spatial autoregression models with nearly optimal rates
 
-This repository contains the source code for the simulations and real data analysis presented in the paper titled "***[Robust estimation for dynamic spatial autoregression models with nearly optimal rates]***".
+This repository contains the source code for the simulations and real data analysis presented in the paper "Lu, Y., Tao, C., Wang, D., Uddin, G. S., Wu, L., & Zhu, X. (2025). Robust estimation for dynamic spatial autoregression models with nearly optimal rates. Journal of Econometrics, 251, 106065."
 
 ## Directory Structure
 
@@ -38,9 +38,9 @@ This folder contains the code for the real data application.
 
 Please ensure you have the following libraries installed:
 - Python 3.x
-- NumPy
-- SciPy
-- (Add any other necessary libraries, e.g., pandas, matplotlib)
+- numPy
+- pandas
+- multiprocessing
 
 ### Execution
 
